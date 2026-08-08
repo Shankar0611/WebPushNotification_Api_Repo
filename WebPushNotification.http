@@ -1,0 +1,6 @@
+@WebPushNotification_HostAddress = http://localhost:5255
+
+GET {{WebPushNotification_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

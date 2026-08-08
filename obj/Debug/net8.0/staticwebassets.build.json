@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Fk1Uzh00BQCcE3m2UCopafjdXcmI2bVdWMyp0HrRQ6U=",
+  "Source": "WebPushNotification",
+  "BasePath": "_content/WebPushNotification",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

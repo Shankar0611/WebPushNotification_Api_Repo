@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code\\Learning\\Backend\\WebPushNotification\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|d:\\code\\learning\\backend\\webpushnotification\\service\\webpushnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|solutionrelative:service\\webpushnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|d:\\code\\learning\\backend\\webpushnotification\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|d:\\code\\learning\\backend\\webpushnotification\\controllers\\pushnotificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|solutionrelative:controllers\\pushnotificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|d:\\code\\learning\\backend\\webpushnotification\\model\\pushregistrationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|solutionrelative:model\\pushregistrationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|d:\\code\\learning\\backend\\webpushnotification\\service\\iwebpushnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|solutionrelative:service\\iwebpushnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|d:\\code\\learning\\backend\\webpushnotification\\model\\pushregistrationmodeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|solutionrelative:model\\pushregistrationmodeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|d:\\code\\learning\\backend\\webpushnotification\\model\\sendnotificationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|solutionrelative:model\\sendnotificationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|d:\\code\\learning\\backend\\webpushnotification\\model\\pushnotificationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|solutionrelative:model\\pushnotificationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|d:\\code\\learning\\backend\\webpushnotification\\staticdata\\pushnotificationdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A06E7993-5DD6-49A1-9385-3DCE93DA5BFB}|WebPushNotification.csproj|solutionrelative:staticdata\\pushnotificationdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IWebPushNotificationService.cs",
+              "DocumentMoniker": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Service\\IWebPushNotificationService.cs",
+              "RelativeDocumentMoniker": "Service\\IWebPushNotificationService.cs",
+              "ToolTip": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Service\\IWebPushNotificationService.cs",
+              "RelativeToolTip": "Service\\IWebPushNotificationService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAoAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T12:00:22.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebPushNotificationService.cs",
+              "DocumentMoniker": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Service\\WebPushNotificationService.cs",
+              "RelativeDocumentMoniker": "Service\\WebPushNotificationService.cs",
+              "ToolTip": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Service\\WebPushNotificationService.cs",
+              "RelativeToolTip": "Service\\WebPushNotificationService.cs",
+              "ViewState": "AQIAAFgAAAAAAAAAAAAowGQAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T12:00:14.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PushRegistrationModel.cs",
+              "DocumentMoniker": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Model\\PushRegistrationModel.cs",
+              "RelativeDocumentMoniker": "Model\\PushRegistrationModel.cs",
+              "ToolTip": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Model\\PushRegistrationModel.cs",
+              "RelativeToolTip": "Model\\PushRegistrationModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T11:52:23.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAACcAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T11:44:11.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PushNotificationController.cs",
+              "DocumentMoniker": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Controllers\\PushNotificationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PushNotificationController.cs",
+              "ToolTip": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Controllers\\PushNotificationController.cs",
+              "RelativeToolTip": "Controllers\\PushNotificationController.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAmwBkAAABdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T12:08:00.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PushRegistrationModelDTO.cs",
+              "DocumentMoniker": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Model\\PushRegistrationModelDTO.cs",
+              "RelativeDocumentMoniker": "Model\\PushRegistrationModelDTO.cs",
+              "ToolTip": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Model\\PushRegistrationModelDTO.cs",
+              "RelativeToolTip": "Model\\PushRegistrationModelDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T12:11:50.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SendNotificationModel.cs",
+              "DocumentMoniker": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Model\\SendNotificationModel.cs",
+              "RelativeDocumentMoniker": "Model\\SendNotificationModel.cs",
+              "ToolTip": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Model\\SendNotificationModel.cs",
+              "RelativeToolTip": "Model\\SendNotificationModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T11:52:51.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PushNotificationResponse.cs",
+              "DocumentMoniker": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Model\\PushNotificationResponse.cs",
+              "RelativeDocumentMoniker": "Model\\PushNotificationResponse.cs",
+              "ToolTip": "D:\\Code\\Learning\\Backend\\WebPushNotification\\Model\\PushNotificationResponse.cs",
+              "RelativeToolTip": "Model\\PushNotificationResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T11:53:25.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PushNotificationData.cs",
+              "DocumentMoniker": "D:\\Code\\Learning\\Backend\\WebPushNotification\\StaticData\\PushNotificationData.cs",
+              "RelativeDocumentMoniker": "StaticData\\PushNotificationData.cs",
+              "ToolTip": "D:\\Code\\Learning\\Backend\\WebPushNotification\\StaticData\\PushNotificationData.cs",
+              "RelativeToolTip": "StaticData\\PushNotificationData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADQAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T11:54:09.814Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
